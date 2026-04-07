@@ -1,0 +1,37 @@
+[
+  {
+    "_id": { "$oid": "671000000000000000000001" },
+    "name": "Gia đình",
+    "description": "Người thân trong gia đình",
+    "ownerId": { "$oid": "670000000000000000000001" },
+    "createdAt": { "$date": "2026-04-01T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "671000000000000000000002" },
+    "name": "Bạn bè",
+    "description": "Bạn bè thân thiết",
+    "ownerId": { "$oid": "670000000000000000000001" },
+    "createdAt": { "$date": "2026-04-01T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "671000000000000000000003" },
+    "name": "Công việc",
+    "description": "Đồng nghiệp và đối tác",
+    "ownerId": { "$oid": "670000000000000000000001" },
+    "createdAt": { "$date": "2026-04-01T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "671000000000000000000004" },
+    "name": "Học tập",
+    "description": "Bạn học, giảng viên",
+    "ownerId": { "$oid": "670000000000000000000001" },
+    "createdAt": { "$date": "2026-04-01T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "671000000000000000000005" },
+    "name": "Khách hàng",
+    "description": "Khách hàng tiềm năng",
+    "ownerId": { "$oid": "670000000000000000000001" },
+    "createdAt": { "$date": "2026-04-01T08:00:00Z" }
+  }
+]

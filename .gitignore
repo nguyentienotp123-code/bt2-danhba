@@ -1,0 +1,28 @@
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Directory for uploads (nếu có)
+uploads/
+
+# Dependency directories
+node_modules/
+.npm
+
+# Optional: IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db

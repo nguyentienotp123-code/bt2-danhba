@@ -1,0 +1,23 @@
+[
+  {
+    "_id": { "$oid": "670000000000000000000001" },
+    "name": "Nguyễn Văn Tiến",
+    "email": "admin@gmail.com",
+    "password": "$2a$10$examplehashedpassword123456789",
+    "createdAt": { "$date": "2026-04-01T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "670000000000000000000002" },
+    "name": "Trần Thị Lan",
+    "email": "lan.tran@gmail.com",
+    "password": "$2a$10$examplehashedpassword123456789",
+    "createdAt": { "$date": "2026-04-02T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "670000000000000000000003" },
+    "name": "Lê Minh Quân",
+    "email": "quan.le@gmail.com",
+    "password": "$2a$10$examplehashedpassword123456789",
+    "createdAt": { "$date": "2026-04-03T08:00:00Z" }
+  }
+]

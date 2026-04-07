@@ -1,0 +1,77 @@
+[
+  {
+    "_id": { "$oid": "672000000000000000000001" },
+    "fullName": "Nguyễn Thị Hoa",
+    "phone": "0987654321",
+    "email": "hoa.nguyen@gmail.com",
+    "address": "123 Nguyễn Trãi, Hà Nội",
+    "city": "Hà Nội",
+    "company": "FPT Software",
+    "groupId": { "$oid": "671000000000000000000003" },
+    "ownerId": { "$oid": "670000000000000000000001" },
+    "isFavorite": true,
+    "interactions": [
+      { "type": "call", "date": { "$date": "2026-04-05T10:00:00Z" }, "note": "Gọi tư vấn dự án" },
+      { "type": "message", "date": { "$date": "2026-04-06T14:30:00Z" }, "note": "Nhắc lịch meeting" }
+    ],
+    "createdAt": { "$date": "2026-04-01T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "672000000000000000000002" },
+    "fullName": "Trần Văn Bình",
+    "phone": "0912345678",
+    "email": "binh.tran@gmail.com",
+    "address": "45 Lê Duẩn, TP.HCM",
+    "city": "Hồ Chí Minh",
+    "company": "Viettel",
+    "groupId": { "$oid": "671000000000000000000002" },
+    "ownerId": { "$oid": "670000000000000000000001" },
+    "isFavorite": false,
+    "interactions": [],
+    "createdAt": { "$date": "2026-04-02T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "672000000000000000000003" },
+    "fullName": "Lê Thị Mai",
+    "phone": "0978123456",
+    "email": "mai.le@gmail.com",
+    "address": "78 Hoàng Hoa Thám, Đà Nẵng",
+    "city": "Đà Nẵng",
+    "company": "Đại học Bách Khoa",
+    "groupId": { "$oid": "671000000000000000000004" },
+    "ownerId": { "$oid": "670000000000000000000001" },
+    "isFavorite": true,
+    "interactions": [
+      { "type": "meeting", "date": { "$date": "2026-04-04T09:00:00Z" }, "note": "Hướng dẫn đồ án" }
+    ],
+    "createdAt": { "$date": "2026-04-03T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "672000000000000000000004" },
+    "fullName": "Phạm Minh Đức",
+    "phone": "0933456789",
+    "email": "duc.pham@gmail.com",
+    "address": "56 Trần Phú, Hà Nội",
+    "city": "Hà Nội",
+    "company": "FPT",
+    "groupId": { "$oid": "671000000000000000000003" },
+    "ownerId": { "$oid": "670000000000000000000001" },
+    "isFavorite": false,
+    "interactions": [],
+    "createdAt": { "$date": "2026-04-04T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "672000000000000000000005" },
+    "fullName": "Hoàng Thị Ngọc",
+    "phone": "0945678901",
+    "email": "ngoc.hoang@gmail.com",
+    "address": "12 Nguyễn Huệ, TP.HCM",
+    "city": "Hồ Chí Minh",
+    "company": "Freelancer",
+    "groupId": { "$oid": "671000000000000000000002" },
+    "ownerId": { "$oid": "670000000000000000000001" },
+    "isFavorite": true,
+    "interactions": [],
+    "createdAt": { "$date": "2026-04-05T08:00:00Z" }
+  }
+]
